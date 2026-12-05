@@ -1,0 +1,19 @@
+{
+  "name": "मिठाइयों का सम्मेलन – समेकित अधिगम साथी",
+  "short_name": "मिठाइयों का सम्मेलन",
+  "lang": "hi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fffaf3",
+  "theme_color": "#8b3f20",
+  "description": "पंचकोश एवं पंचपदी आधारित हिंदी अधिगम गतिविधि ऐप",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
